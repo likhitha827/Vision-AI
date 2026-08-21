@@ -1,0 +1,6 @@
+{
+  "name": "Vision AI Multimodal & Accessible Platform",
+  "description": "An accessible multimodal vision intelligence platform designed for visually impaired and sighted users alike, featuring voice-over audio navigation, spoken tours, speech-to-text dictation, spatial object perception, high-contrast modes, and keyboard shortcuts.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
